@@ -3,7 +3,7 @@ title: Privacy Policy
 layout: legal
 ---
 
-*Last updated: 20 November 2026*
+*Last updated: 4 December 2026*
 
 Mandarin Hero is made by Nuli (nuli.nl). This policy says what the app collects, why, and what you can do about it. Questions: info@nuli.nl.
 
@@ -15,7 +15,7 @@ Mandarin Hero is made by Nuli (nuli.nl). This policy says what the app collects,
 
 **Purchases.** Hero Pro is bought through the App Store or Google Play; we never see your payment details. RevenueCat checks your purchases for us, under your account's random id, and receives the store's purchase record (product, price, dates).
 
-**Blog emails.** If you sign up for new blog posts on nuli.nl, we store your email address and the language you chose, and email you each new post. Every email has an unsubscribe link; unsubscribing stops them straight away.
+**Blog emails.** If you sign up for new blog posts, we first email you a link to confirm. Only once you confirm do we store your email address and the language you chose, and email you each new post. Every email has an unsubscribe link; unsubscribing stops them straight away.
 
 **Usage statistics.** To see how the app is used and what to improve, Mandarin Hero sends anonymous usage statistics to PostHog (EU servers): which screens and features you use, study sessions, and your device type, OS, app version, language and approximate location (country and city, derived from your IP address, which is then discarded). For new users, the first session is recorded as a screen recording with all text and images masked. None of this is linked to your account or email. You can switch it off any time in Profile → Settings → Account → "Share usage stats".
 
