@@ -2,12 +2,16 @@
 
 Run every Monday morning by .github/workflows/weekly-blog-digest.yml. Lists the posts dated in the
 past seven days (live on the site or not, emailed to subscribers or not) and every post scheduled
-after now, and warns when nothing is scheduled for the coming week. --dry-run prints the email.
+after now, and warns when nothing is scheduled for the coming week. Then each post's numbers from
+PostHog (the site's page views and store taps, project 291632; POSTHOG_API_KEY, a personal key with
+query read): views and store taps in the past seven days and in all, and where visitors came from.
+The site keeps no cookies, so a view is a page load, not a person. --dry-run prints the email.
 """
 
 import datetime
 import glob
 import html
+import json
 import os
 import sys
 import urllib.request
@@ -20,6 +24,35 @@ TO = "info@nuli.nl"
 SENDER = "Mandarin Hero blog <hello@mandarinhero.nuli.nl>"
 AMS = ZoneInfo("Europe/Amsterdam")
 WEEK = datetime.timedelta(days=7)
+POSTHOG = "https://eu.posthog.com/api/projects/291632/query/"
+STATS = """
+SELECT trimRight(properties.$pathname, '/') AS path,
+       countIf(event = '$pageview' AND timestamp > now() - INTERVAL 7 DAY),
+       countIf(event = '$pageview'),
+       countIf(event = 'store_click' AND timestamp > now() - INTERVAL 7 DAY),
+       countIf(event = 'store_click'),
+       topKIf(2)(properties.$referring_domain, event = '$pageview' AND properties.$referring_domain != 'mandarinhero.app')
+FROM events
+WHERE properties.$host = 'mandarinhero.app' AND properties.$pathname LIKE '/blog/%'
+  AND event IN ('$pageview', 'store_click')
+GROUP BY path
+"""
+
+
+def stats():
+    """{path without the trailing slash: (views 7d, views, taps 7d, taps, [top sources])}, or None."""
+    key = os.environ.get("POSTHOG_API_KEY")
+    if not key:
+        return None
+    req = urllib.request.Request(POSTHOG, data=json.dumps({"query": {"kind": "HogQLQuery", "query": STATS}}).encode(),
+                                 headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json"})
+    with urllib.request.urlopen(req, timeout=60) as res:
+        return {row[0]: row[1:] for row in json.load(res)["results"]}
+
+
+def source(domains):
+    names = {"$direct": "direct", "www.google.com": "Google", "www.reddit.com": "Reddit", "www.bing.com": "Bing"}
+    return ", ".join(names.get(d, d) for d in domains if d) or "–"
 
 
 def posts():
@@ -78,6 +111,40 @@ def main():
         lines.append(f"  {when(date)}  [{lang(post)}] {post['title']}\n    /blog/{slug}/")
         rows.append(f"<p style=\"margin:0 0 12px\">{when(date)} · {lang(post)}<br>"
                     f"<b>{html.escape(post['title'])}</b><br><span style=\"color:#6a6a6a\">/blog/{slug}/</span></p>")
+
+    numbers = stats()
+    lines.append("\nViews per post (this week / all time; store taps the same)")
+    rows.append("<h2 style=\"font-size:18px;margin:28px 0 8px\">Views per post</h2>")
+    if numbers is None:
+        lines.append("  No PostHog key (POSTHOG_API_KEY), so no numbers.")
+        rows.append("<p>No PostHog key (POSTHOG_API_KEY), so no numbers.</p>")
+    else:
+        index = numbers.get("/blog", (0, 0, 0, 0, []))
+        total7 = sum(v[0] for v in numbers.values())
+        lines.append(f"  The whole blog: {total7} views this week (the post list itself {index[0]}).")
+        rows.append(f"<p>The whole blog: <b>{total7}</b> views this week (the post list itself {index[0]}).</p>")
+        table = []
+        for slug, post, date in all_posts:
+            if date > now:
+                continue
+            v7, v, s7, s, refs = numbers.get(f"/blog/{slug}", (0, 0, 0, 0, []))
+            table.append((v7, v, s7, s, refs, slug, post))
+        table.sort(key=lambda x: (x[0], x[1]), reverse=True)
+        cells = []
+        for v7, v, s7, s, refs, slug, post in table:
+            lines.append(f"  {v7:>4} / {v:<5} taps {s7}/{s}  [{lang(post)}] {post['title'][:60]}  ({source(refs)})")
+            cells.append(f"<tr><td style=\"padding:4px 8px 4px 0\"><a href=\"{SITE}/blog/{slug}/\">"
+                         f"{html.escape(post['title'])}</a> <span style=\"color:#6a6a6a\">{lang(post)}</span></td>"
+                         f"<td align=\"right\"><b>{v7}</b></td><td align=\"right\">{v}</td>"
+                         f"<td align=\"right\">{s7} / {s}</td><td style=\"padding-left:8px;color:#6a6a6a\">"
+                         f"{html.escape(source(refs))}</td></tr>")
+        rows.append("<table style=\"border-collapse:collapse;font-size:13px\"><tr style=\"color:#6a6a6a\">"
+                    "<td>Post</td><td align=\"right\">Week</td><td align=\"right\">All</td>"
+                    "<td align=\"right\">Store taps</td><td style=\"padding-left:8px\">From</td></tr>"
+                    + "".join(cells) + "</table>")
+        lines.append("  A view is a page load (the site keeps no cookies), not a person.")
+        rows.append("<p style=\"font-size:12px;color:#6a6a6a\">A view is a page load (the site keeps no cookies), "
+                    "not a person. Store taps: week / all time.</p>")
 
     week = now.astimezone(AMS).strftime("%d %b %Y")
     subject = f"Blog this week: {len(past)} posted, {len(upcoming)} scheduled ({week})"

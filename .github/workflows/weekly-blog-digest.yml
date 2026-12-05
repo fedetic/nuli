@@ -15,4 +15,5 @@ jobs:
       - name: Email the week's overview
         env:
           RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+          POSTHOG_API_KEY: ${{ secrets.POSTHOG_API_KEY }}
         run: python3 scripts/weekly_blog_digest.py
