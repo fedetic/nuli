@@ -1,0 +1,18 @@
+# Every Monday morning, email info@nuli.nl what the Mandarin Hero blog posted in the past week
+# and what's scheduled (scripts/weekly_blog_digest.py).
+name: Weekly blog digest
+
+on:
+  schedule:
+    - cron: "7 7 * * 1"
+  workflow_dispatch:
+
+jobs:
+  digest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Email the week's overview
+        env:
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+        run: python3 scripts/weekly_blog_digest.py
