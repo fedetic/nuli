@@ -100,18 +100,7 @@
   border-radius: 0;
   display: block;
   height: auto;
-  margin: 0 auto;
-  max-width: 1120px;
   width: 100%;
-}
-
-/* Wider than the banner: a framed poster, not a stretched band (px: the root font size scales). */
-@media (min-width: 1152px) {
-  .mh .mh-journey {
-    border-radius: 1.5rem;
-    box-shadow: 0 8px 32px rgba(47, 109, 179, .18);
-    margin: 2rem auto 1rem;
-  }
 }
 
 .mh .mh-video {
