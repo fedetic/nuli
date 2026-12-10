@@ -1,0 +1,49 @@
+{{ define "main" }}
+{{/* A friend's invite link, mandarinhero.app/add/<code> (netlify.toml): with the app it opens there
+   instead (.well-known), without it this page brings the code along. Android's goes through Play's
+   install referrer; an iPhone has none, so the button copies it. */}}
+{{ $app := site.Home }}
+
+<div class="mh mh-invite">
+  <section class="mh-section mh-end">
+    <div class="mh-wrap">
+      <img src="{{ $app.Params.icon }}" alt="" class="mh-end-icon" width="256" height="256">
+      <h1 class="mh-h2" data-en="A friend invited you to learn Chinese" data-nl="Een vriend nodigt je uit om Chinees te leren">A friend invited you to learn Chinese</h1>
+      <p data-en="Join them on Mandarin Hero and you both get a week of Hero Pro, free." data-nl="Doe mee met Mandarin Hero en jullie krijgen allebei een week Hero Pro cadeau.">Join them on Mandarin Hero and you both get a week of Hero Pro, free.</p>
+      <div class="mh-get">
+        <a href="{{ $app.Params.appStoreUrl }}" class="mh-btn" id="ios" data-en="Get it on the App Store" data-nl="Download in de App Store">Get it on the App Store</a>
+        <a href="{{ $app.Params.playStoreUrl }}" class="mh-btn" id="android" data-en="Get it on Google Play" data-nl="Download op Google Play">Get it on Google Play</a>
+      </div>
+      <div id="code" hidden>
+        <p class="mh-fine" data-en="Then add your friend in the app, under Hero › Friends:" data-nl="Voeg daarna je vriend toe in de app, bij Held › Vrienden:">Then add your friend in the app, under Hero › Friends:</p>
+        <p class="mh-invite-code"></p>
+      </div>
+    </div>
+  </section>
+</div>
+
+<script>
+  (function () {
+    var $ = function (id) { return document.getElementById(id); };
+    if (/^nl/.test(navigator.language)) {
+      document.documentElement.lang = 'nl';
+      document.querySelectorAll('[data-nl]').forEach(function (el) { el.textContent = el.dataset.nl; });
+    }
+    // An iPad says it's a Mac.
+    var iOS = /iPhone|iPad/.test(navigator.userAgent) || (/Mac/.test(navigator.userAgent) && navigator.maxTouchPoints > 1);
+    var android = /Android/.test(navigator.userAgent);
+    $('ios').hidden = android;
+    $('android').hidden = iOS;
+    var code = (/^\/add\/([a-hj-np-z2-9]{6})\/?$/i.exec(location.pathname) || [])[1];
+    if (!code) return;
+    code = code.toUpperCase();
+    $('code').hidden = false;
+    document.querySelector('.mh-invite-code').textContent = code;
+    $('android').href += '&referrer=' + encodeURIComponent('utm_source=friend&utm_content=' + code);
+    $('ios').addEventListener('click', function () {
+      if (navigator.clipboard) navigator.clipboard.writeText(code).catch(function () {});
+    });
+  })();
+</script>
+
+{{ end }}

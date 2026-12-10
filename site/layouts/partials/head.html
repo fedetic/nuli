@@ -2,7 +2,8 @@
 
   <title>{{ with .Params.seoTitle }}{{ . }}{{ else }}{{ .Title }} | {{ $.Site.Title }}{{ end }}</title>
   <meta name="description" content="{{ with .Description }}{{ . }}{{ else }}{{ .Site.Params.description }}{{ end }}">
-  <link rel="canonical" href="{{ .Permalink }}">
+  {{/* An invite's address has the friend's code: naming the page's own would lose it. */}}
+  {{ if ne .Layout "invite" }}<link rel="canonical" href="{{ .Permalink }}">{{ end }}
   {{ with .Params.robots }}<meta name="robots" content="{{ . }}">{{ end }}
   {{/* A post and its translation share a translationKey; each names the other for search engines. */}}
   {{ with .Params.translationKey }}
@@ -38,7 +39,11 @@
 	<meta name="theme-color" content="#fff">
 
   <!-- Open Graph Hugo https://gohugo.io/templates/internal/#open-graph -->
-  {{ template "_internal/opengraph.html" . }}
+  {{ if eq .Layout "invite" -}}
+  <meta property="og:title" content="{{ .Title }}">
+  <meta property="og:description" content="{{ .Description }}">
+  <meta property="og:image" content="{{ "img/apps/mandarinhero/og.jpg" | absURL }}">
+  {{- else }}{{ template "_internal/opengraph.html" . }}{{ end }}
   {{ partial "schema" . }}
   {{ partial "analytics" . }}
 </head>

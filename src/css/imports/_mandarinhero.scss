@@ -424,6 +424,23 @@
   justify-content: center;
 }
 
+/* A friend's invite */
+
+.mh-invite [hidden] {
+  display: none;
+}
+
+.mh-invite .mh-wrap > p {
+  margin: 0 auto 1.5rem;
+}
+
+.mh .mh-invite-code {
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: .2em;
+  margin: .5rem auto 0;
+}
+
 .mh .mh-links {
   max-width: none;
   display: flex;

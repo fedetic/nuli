@@ -27,6 +27,13 @@
   status = 200
   force = true
 
+# A friend's invite: one page for every code, which it reads from its address.
+[[redirects]]
+  from = "https://mandarinhero.app/add/*"
+  to = "/mh/add/index.html"
+  status = 200
+  force = true
+
 [[redirects]]
   from = "https://mandarinhero.app/*"
   to = "/mh/:splat"
@@ -69,6 +76,17 @@
   to = "https://mandarinhero.app/terms/"
   status = 301
   force = true
+
+# No extension to go by, and Apple wants JSON.
+[[headers]]
+  for = "/.well-known/apple-app-site-association"
+  [headers.values]
+    Content-Type = "application/json"
+
+[[headers]]
+  for = "/mh/.well-known/apple-app-site-association"
+  [headers.values]
+    Content-Type = "application/json"
 
 [[plugins]]
   package = "netlify-plugin-cypress"

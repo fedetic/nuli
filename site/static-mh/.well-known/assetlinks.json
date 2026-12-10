@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.mandarinhero.app",
+      "sha256_cert_fingerprints": ["3F:CF:96:F2:20:F1:3D:2B:65:9A:7A:4E:C6:E9:CF:D5:C1:F5:F3:5A:78:45:CC:FA:D7:E5:87:31:E1:D5:7C:45"]
+    }
+  }
+]

@@ -1,0 +1,5 @@
+{
+  "applinks": {
+    "details": [{ "appIDs": ["QKKDJANNHR.com.mandarinhero.app"], "components": [{ "/": "/add/*" }] }]
+  }
+}
