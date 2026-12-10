@@ -27,6 +27,20 @@
   status = 200
   force = true
 
+# What lets the app open its invite links. Not kept in a .well-known folder: Netlify leaves
+# one inside mh/ out of the deploy.
+[[redirects]]
+  from = "https://mandarinhero.app/.well-known/apple-app-site-association"
+  to = "/mh/app-links/apple-app-site-association.json"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "https://mandarinhero.app/.well-known/assetlinks.json"
+  to = "/mh/app-links/assetlinks.json"
+  status = 200
+  force = true
+
 # A friend's invite: one page for every code, which it reads from its address.
 [[redirects]]
   from = "https://mandarinhero.app/add/*"
@@ -76,17 +90,6 @@
   to = "https://mandarinhero.app/terms/"
   status = 301
   force = true
-
-# No extension to go by, and Apple wants JSON.
-[[headers]]
-  for = "/.well-known/apple-app-site-association"
-  [headers.values]
-    Content-Type = "application/json"
-
-[[headers]]
-  for = "/mh/.well-known/apple-app-site-association"
-  [headers.values]
-    Content-Type = "application/json"
 
 [[plugins]]
   package = "netlify-plugin-cypress"
