@@ -3,7 +3,7 @@ title: Terms of Use
 layout: legal
 ---
 
-*Last updated: 12 October 2026*
+*Last updated: 15 December 2026*
 
 These terms apply to the Mandarin Hero app, made by Nuli (nuli.nl). By using the app you agree to them. Questions: info@nuli.nl.
 
