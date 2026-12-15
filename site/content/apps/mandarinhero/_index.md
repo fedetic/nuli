@@ -17,7 +17,7 @@ faq:
   - q: How long until I can hold a conversation?
     a: "Your first real exchanges, like ordering, paying or introducing yourself, come within your first lessons. Fluency takes far longer: about 2,200 hours, by the US Foreign Service Institute's estimate. There's no shortcut, so Mandarin Hero makes every hour count for you: no fluff, just what builds fluency."
   - q: What's free?
-    a: "The first four lessons (first words, numbers, telling the time and meeting people), HSK 1 in Flashcards, and reviews of everything you've learned, forever. No ads. Hero Pro unlocks every lesson and HSK 2 to 6."
+    a: "Start free with no ads: your first lessons and all your reviews. Hero Pro unlocks every lesson and all of HSK 1-6."
   - q: Is it in Dutch?
     a: "Yes. The whole app, and every card, is in English or Dutch."
 layout: mandarinhero

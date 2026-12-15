@@ -54,4 +54,4 @@ In 2021 a new standard was published with **nine levels in three bands** and a c
 - **If you need the certificate** for study, a scholarship or a job: yes, and practise in the exam format.
 - **If you want to speak:** use the HSK lists as a map of useful words, but learn them in phrases and say them out loud. The test can come later, or never.
 
-[Mandarin Hero](/) does both. Its lessons teach the spoken Mandarin of real situations, and you can switch on whole HSK levels, all 5,000 words of HSK 1 to 6, each with natural example sentences. HSK 1 is free. Curious how long this takes? Here's [an honest timeline](/blog/how-long-to-learn-conversational-mandarin/).
+[Mandarin Hero](/) does both. Its lessons teach the spoken Mandarin of real situations, and you can switch on whole HSK levels, all 5,000 words of HSK 1 to 6, each with natural example sentences. It's free to start, and Hero Pro unlocks all of HSK 1 to 6. Curious how long this takes? Here's [an honest timeline](/blog/how-long-to-learn-conversational-mandarin/).

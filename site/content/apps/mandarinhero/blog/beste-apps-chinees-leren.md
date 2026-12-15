@@ -13,7 +13,7 @@ faq:
   - q: "Kun je Mandarijn leren spreken met alleen een app?"
     a: "Een app brengt je ver: woorden, luisteren, tonen en zinnen die je meteen kunt gebruiken. Voor vrije gesprekken heb je daarnaast echte oefening met mensen nodig, via een docent, een taaluitwisseling of vrienden."
   - q: "Is Mandarin Hero gratis?"
-    a: "Je begint gratis, zonder advertenties, en alles wat je geleerd hebt blijf je gratis herhalen. Hero Pro geeft je alle lessen en HSK 3 tot en met 6."
+    a: "Begin gratis, zonder advertenties: je eerste lessen en al je herhalingen. Hero Pro geeft je alle lessen en heel HSK 1-6."
 ---
 
 *Wij maken [Mandarin Hero](/), dus houd daar rekening mee. We hebben geprobeerd eerlijk te zijn: elke app hieronder is ergens echt goed in, en een aantal werkt goed samen.*

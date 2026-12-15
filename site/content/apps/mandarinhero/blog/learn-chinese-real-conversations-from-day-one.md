@@ -84,4 +84,4 @@ That's a real sentence you can use in a real shop on your first day.
 
 Real Mandarin is messy, fast and full of variety. You'll meet it eventually. The only question is where: in a practice session, where you can hear it again and again, or at a counter with a queue behind you. We'd rather it's the first.
 
-If that sounds like the kind of training you want, [Mandarin Hero](/) starts you on real conversations from the first lesson, and the first four lessons are free. Want to sound natural sooner? Start with [啊, 呢, 吧 and 嘛](/blog/chinese-particles-a-ne-ba-ma/), the four little words that real conversations are full of.
+If that sounds like the kind of training you want, [Mandarin Hero](/) starts you on real conversations from the first lesson, and your first lessons are free. Want to sound natural sooner? Start with [啊, 呢, 吧 and 嘛](/blog/chinese-particles-a-ne-ba-ma/), the four little words that real conversations are full of.

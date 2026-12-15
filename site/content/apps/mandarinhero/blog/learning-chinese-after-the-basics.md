@@ -79,7 +79,7 @@ The fix is the same for all four: **lots of words, kept for good, used in real c
 - **It doesn't score your pronunciation.** You compare yourself with the audio. If you want a score, HelloChinese does that well.
 - **It isn't exam prep.** It teaches the HSK words, but not the reading and test practice the exam needs.
 - **It's not a person.** For free conversation, add a tutor or language partner once the lessons feel easy.
-- **Most of it is Hero Pro.** The first four lessons and HSK 1 are free, and everything you've learned stays free to review. The other lessons and HSK 2 to 6 need Hero Pro, which is exactly the part that matters after the basics. You can try it free for a week.
+- **Most of it is Hero Pro.** Your first lessons are free, and everything you've learned stays free to review. Hero Pro unlocks every lesson and all of HSK 1 to 6, which is exactly the part that matters after the basics. You can try it free for a week.
 
 ## The short version
 

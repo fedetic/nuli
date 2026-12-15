@@ -55,4 +55,4 @@ In 2021 verscheen een nieuwe standaard met **negen niveaus in drie groepen** en 
 - **Heb je het certificaat nodig** voor een studie, beurs of baan: ja, en oefen ook in het examenformat.
 - **Wil je vooral spreken:** gebruik de HSK-lijsten als kaart van nuttige woorden, maar leer ze in zinnen en zeg ze hardop. Het examen kan later, of nooit.
 
-[Mandarin Hero](/) doet allebei. De lessen leren je het gesproken Mandarijn van echte situaties, en je zet hele HSK-niveaus aan: alle 5000 woorden van HSK 1 tot 6, elk met natuurlijke voorbeeldzinnen en volledig in het Nederlands. HSK 1 is gratis. Benieuwd hoe lang dit duurt? Lees [hoe lang het duurt om Chinees te leren spreken](/blog/hoe-lang-duurt-chinees-leren/).
+[Mandarin Hero](/) doet allebei. De lessen leren je het gesproken Mandarijn van echte situaties, en je zet hele HSK-niveaus aan: alle 5000 woorden van HSK 1 tot 6, elk met natuurlijke voorbeeldzinnen en volledig in het Nederlands. Je begint gratis, en Hero Pro geeft je heel HSK 1 tot en met 6. Benieuwd hoe lang dit duurt? Lees [hoe lang het duurt om Chinees te leren spreken](/blog/hoe-lang-duurt-chinees-leren/).
