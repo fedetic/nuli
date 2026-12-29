@@ -94,7 +94,7 @@ We built [Mandarin Hero](/) because we wanted both halves in one place: the memo
 | Saying it out loud | No | A role-play in every lesson |
 | Price | Free (paid on iPhone) | First lessons and all your reviews free |
 
-To be fair to Anki: it's free, and nothing beats it if you want to review *anything*, with total control. And to be honest about Mandarin Hero: it doesn't grade your pronunciation, and it isn't a real person. Once the first lessons feel easy, **a weekly half hour with a tutor** is still the best way to move on to free conversation.
+To be fair to Anki: it's free, and nothing beats it if you want to review *anything*, with total control. And to be honest about Mandarin Hero: it checks your tones (with Hero Pro) but not your consonants and vowels, and it isn't a real person. Once the first lessons feel easy, **a weekly half hour with a tutor** is still the best way to move on to free conversation.
 
 ## The bottom line
 

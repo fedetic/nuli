@@ -3,10 +3,11 @@ title: "The best apps to learn spoken Mandarin in 2026: an honest comparison"
 seoTitle: "Best apps to learn to speak Mandarin Chinese (2026): honest comparison"
 description: "Mandarin Hero, HelloChinese, Duolingo, Anki, Pleco and a tutor compared for one goal: actually speaking everyday Mandarin. What each is best at, and what to combine."
 date: 2026-10-14
+lastmod: 2026-12-29
 translationKey: best-apps
 faq:
   - q: "What is the best app to learn to speak Mandarin?"
-    a: "It depends on where you are. For conversation-first learning of everyday, colloquial Mandarin, Mandarin Hero is built for exactly that. For a gentle, structured start with pronunciation scoring, HelloChinese is strong. For a daily habit with games, Duolingo. Most learners do best combining one course app with Pleco as a dictionary and, later, a tutor."
+    a: "It depends on where you are. For conversation-first learning of everyday, colloquial Mandarin, Mandarin Hero is built for exactly that, and with Hero Pro it checks your tones as you speak. For a gentle, structured start with pronunciation scoring, HelloChinese is strong. For a daily habit with games, Duolingo. Most learners do best combining one course app with Pleco as a dictionary and, later, a tutor."
   - q: "Can you learn to speak Mandarin with just an app?"
     a: "An app can take you a long way: vocabulary, listening, tones and ready-to-use phrases. To hold free conversations you also need real practice with people, through a tutor, a language exchange or friends."
   - q: "Is Duolingo good for learning Chinese?"
@@ -23,7 +24,7 @@ Most Mandarin apps are built to teach you *about* Chinese. Fewer are built to ge
 
 | App | Best for | Speaking practice | Everyday, colloquial phrasing |
 |---|---|---|---|
-| **Mandarin Hero** | Real-life conversations, beginners up | Role-play out loud in every lesson | Core focus |
+| **Mandarin Hero** | Real-life conversations, beginners up | Role-play out loud in every lesson, and a tone check on every syllable (Hero Pro) | Core focus |
 | **HelloChinese** | A structured start for beginners | Speech recognition scores your pronunciation | Some |
 | **Duolingo** | A daily, game-like habit | Short repeat-after-me exercises | Limited |
 | **Anki** | Reviewing anything, fully customisable | None built in | Depends on your deck |
@@ -34,9 +35,13 @@ Most Mandarin apps are built to teach you *about* Chinese. Fewer are built to ge
 
 **Best for:** learners who want to speak the Mandarin people actually use.
 
-Every lesson is a real situation: ordering food, a taxi, the airport, the doctor, chatting with a friend on WeChat, KTV. First you learn its key words, then its handy phrases. Then you hear the conversation as people really have it, and play your part out loud in a role-play. Spaced repetition brings every word and phrase back right before you'd forget it. The lines use the particles and set phrases natives use (好啊, 加个微信吧, 还差得远呢), not textbook phrasing. There are 35 lessons, plus all HSK 1 to 6 vocabulary for extra practice, and the whole app is in English or Dutch.
+Every lesson is a real situation: ordering food, a taxi, the airport, the doctor, chatting with a friend on WeChat, KTV. First you learn its key words, then its handy phrases. Then you hear the conversation as people really have it, and play your part out loud in a role-play.
 
-**Weaker at:** it doesn't score your pronunciation, so you compare yourself with the audio. And it's a younger, smaller app than the big names.
+It also listens to how you say it. On a Speak card you say the word or phrase from memory, and every syllable turns green or red for its tone. A red one tells you which tone you said instead. It expects the tones people really use, so 你好 should sound like *ní hǎo*. The check runs on your phone, so your recording never leaves it. It's part of Hero Pro.
+
+Spaced repetition brings every word and phrase back right before you'd forget it. The lines use the particles and set phrases natives use (好啊, 加个微信吧, 还差得远呢), not textbook phrasing. There are 35 lessons, plus all HSK 1 to 6 vocabulary for extra practice, and the whole app is in English or Dutch.
+
+**Weaker at:** the check covers your tones, not your consonants and vowels yet. For those you compare yourself with the audio. And it's a younger, smaller app than the big names.
 
 ## HelloChinese
 
@@ -81,7 +86,7 @@ Nothing replaces talking with a real person. Once you know a few hundred words a
 ## Which should you pick?
 
 - **"I want to talk with people, from zero."** Start with Mandarin Hero, keep Pleco for lookups, and add a tutor once the first lessons feel easy.
-- **"I want gentle structure and pronunciation feedback."** HelloChinese, and later Mandarin Hero for everyday conversations.
+- **"I want gentle structure and pronunciation feedback."** HelloChinese, and later Mandarin Hero for everyday conversations. If it's mostly your tones you want checked, you can start with Mandarin Hero.
 - **"I just need a daily habit."** Duolingo, but add a conversation-focused app once you want to speak.
 - **"I love building my own system."** Anki plus Pleco.
 - **"I'm studying for the HSK exam."** You need exam-style practice and reading. A conversation app helps you remember the words, but it isn't exam prep.

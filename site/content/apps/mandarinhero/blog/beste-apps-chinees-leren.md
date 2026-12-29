@@ -3,11 +3,12 @@ title: "De beste apps om Chinees (Mandarijn) te leren spreken in 2026"
 seoTitle: "Chinees leren met een app: de beste apps om Mandarijn te spreken (2026)"
 description: "Mandarin Hero, HelloChinese, Duolingo, Anki, Pleco en een docent eerlijk vergeleken, met één doel: echt alledaags Mandarijn leren spreken. Ook: welke apps werken in het Nederlands?"
 date: 2026-10-14
+lastmod: 2026-12-29
 lang: nl
 translationKey: best-apps
 faq:
   - q: "Wat is de beste app om Chinees te leren spreken?"
-    a: "Dat hangt af van waar je staat. Wil je vooral alledaags, spreektalig Mandarijn leren voor echte gesprekken, dan is Mandarin Hero daar precies voor gemaakt, en volledig in het Nederlands. Voor een rustige, gestructureerde start met uitspraakfeedback is HelloChinese sterk. Voor een dagelijkse gewoonte met spelletjes: Duolingo. De meeste mensen combineren een cursus-app met Pleco als woordenboek en later een docent."
+    a: "Dat hangt af van waar je staat. Wil je vooral alledaags, spreektalig Mandarijn leren voor echte gesprekken, dan is Mandarin Hero daar precies voor gemaakt, volledig in het Nederlands, en met Hero Pro checkt de app je tonen terwijl je praat. Voor een rustige, gestructureerde start met uitspraakfeedback is HelloChinese sterk. Voor een dagelijkse gewoonte met spelletjes: Duolingo. De meeste mensen combineren een cursus-app met Pleco als woordenboek en later een docent."
   - q: "Kan ik Chinees leren met een app in het Nederlands?"
     a: "Ja. Mandarin Hero is volledig in het Nederlands, inclusief elke kaart en elke uitleg. Veel andere Chinese apps leer je via het Engels; kijk bij het instellen welke talen een app aanbiedt."
   - q: "Kun je Mandarijn leren spreken met alleen een app?"
@@ -24,7 +25,7 @@ De meeste apps voor Chinees leren je *over* de taal. Veel minder apps zorgen dat
 
 | App | Het best voor | Spreken oefenen | Alledaagse spreektaal |
 |---|---|---|---|
-| **Mandarin Hero** | Echte gesprekken, vanaf nul | Rollenspel hardop in elke les | De kern |
+| **Mandarin Hero** | Echte gesprekken, vanaf nul | Rollenspel hardop in elke les, en een tooncheck per lettergreep (Hero Pro) | De kern |
 | **HelloChinese** | Een gestructureerde start | Spraakherkenning beoordeelt je uitspraak | Een beetje |
 | **Duolingo** | Een dagelijkse gewoonte als spel | Korte nazeg-oefeningen | Beperkt |
 | **Anki** | Alles herhalen, volledig zelf in te richten | Niet ingebouwd | Hangt af van je kaarten |
@@ -35,9 +36,13 @@ De meeste apps voor Chinees leren je *over* de taal. Veel minder apps zorgen dat
 
 **Het best voor:** wie het Mandarijn wil spreken dat mensen echt gebruiken, en dat in het Nederlands wil leren.
 
-Elke les is een echte situatie: eten bestellen, een taxi, het vliegveld, de dokter, chatten met een vriend op WeChat, karaoke. Eerst leer je de belangrijkste woorden, dan de handige zinnen. Daarna hoor je het gesprek zoals mensen het echt voeren, en speel je je eigen rol hardop. Gespreide herhaling laat elk woord en elke zin terugkomen vlak voordat je ze vergeet. De zinnen gebruiken de partikels en vaste uitdrukkingen die Chinezen zelf gebruiken (好啊, 加个微信吧, 还差得远呢), geen schoolboekzinnen. Er zijn 35 lessen, plus alle woorden van HSK 1 tot en met 6 om extra te oefenen. De hele app, met elke kaart, is in het Nederlands of Engels.
+Elke les is een echte situatie: eten bestellen, een taxi, het vliegveld, de dokter, chatten met een vriend op WeChat, karaoke. Eerst leer je de belangrijkste woorden, dan de handige zinnen. Daarna hoor je het gesprek zoals mensen het echt voeren, en speel je je eigen rol hardop.
 
-**Minder sterk in:** de app beoordeelt je uitspraak niet; je vergelijkt jezelf met de audio. En hij is jonger en kleiner dan de grote namen.
+De app luistert ook hoe je het zegt. Op een spreekkaart zeg je het woord of de zin uit je hoofd, en elke lettergreep wordt groen of rood voor de toon. Bij een rode zie je welke toon je wél zei. De check gaat uit van de tonen zoals mensen ze echt uitspreken, dus 你好 hoort te klinken als *ní hǎo*. Alles gebeurt op je telefoon, dus je opname blijft daar. De tooncheck hoort bij Hero Pro.
+
+Gespreide herhaling laat elk woord en elke zin terugkomen vlak voordat je ze vergeet. De zinnen gebruiken de partikels en vaste uitdrukkingen die Chinezen zelf gebruiken (好啊, 加个微信吧, 还差得远呢), geen schoolboekzinnen. Er zijn 35 lessen, plus alle woorden van HSK 1 tot en met 6 om extra te oefenen. De hele app, met elke kaart, is in het Nederlands of Engels.
+
+**Minder sterk in:** de check kijkt naar je tonen, nog niet naar je medeklinkers en klinkers. Daarvoor vergelijk je jezelf met de audio. En de app is jonger en kleiner dan de grote namen.
 
 ## HelloChinese
 
@@ -82,7 +87,7 @@ Niets vervangt praten met een echt mens. Ken je een paar honderd woorden en zinn
 ## Welke kies je?
 
 - **"Ik wil met mensen praten, en begin bij nul."** Begin met Mandarin Hero, houd Pleco bij de hand om op te zoeken, en neem er een docent bij zodra de eerste lessen makkelijk voelen.
-- **"Ik wil rustige structuur en feedback op mijn uitspraak."** HelloChinese, en later Mandarin Hero voor alledaagse gesprekken.
+- **"Ik wil rustige structuur en feedback op mijn uitspraak."** HelloChinese, en later Mandarin Hero voor alledaagse gesprekken. Wil je vooral je tonen laten checken, dan kun je meteen met Mandarin Hero beginnen.
 - **"Ik zoek vooral een dagelijkse gewoonte."** Duolingo, maar neem er een app voor gesprekken bij zodra je wilt spreken.
 - **"Ik bouw graag mijn eigen systeem."** Anki met Pleco.
 - **"Ik leer voor het HSK-examen."** Dan heb je examenoefening en lezen nodig. Een gespreksapp helpt je de woorden te onthouden, maar is geen examentraining.

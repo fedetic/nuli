@@ -88,4 +88,4 @@ And if you *do* want to read and write, a system goes from useful to essential. 
 - **A steady daily inflow.** You tell it how many minutes a day you have, and it sets your new cards to match, ten a day for ten minutes.
 - **Listen and speak, or read and write, or all of it.** The app asks what you're learning for. Speak-only learners get listening and speaking cards; characters are an option, not a requirement.
 
-To be honest about the limits: it doesn't grade your pronunciation, and it isn't a real person. Keep the tutor and the dinners. Mandarin Hero makes sure the words are there when you need them. Wondering whether it's worth starting at all? Here's [what being really fluent gives you](/blog/why-learn-mandarin/).
+To be honest about the limits: it checks your tones (with Hero Pro) but not your consonants and vowels, and it isn't a real person. Keep the tutor and the dinners. Mandarin Hero makes sure the words are there when you need them. Wondering whether it's worth starting at all? Here's [what being really fluent gives you](/blog/why-learn-mandarin/).
