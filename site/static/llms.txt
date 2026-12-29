@@ -10,6 +10,7 @@ Mandarin Hero is an iPhone and Android app for learning colloquial, everyday spo
 - Spaced repetition: every word and phrase comes back right before you'd forget it.
 - Natural example sentences with the particles natives use (啊, 呢, 吧, 嘛), audio on every line, tone practice from day one, and a memory story for every character.
 - All HSK 1–6 vocabulary (about 5,000 words) for extra practice.
+- Tone check (Hero Pro): say a word or phrase and see, syllable by syllable, which tone was off. It runs on the phone; recordings never leave it. It checks tones, not consonants and vowels.
 - The whole app is in English or Dutch.
 - Free to start, no ads: your first lessons and all your reviews. Hero Pro unlocks every lesson and all of HSK 1–6.
 
