@@ -67,4 +67,4 @@ Veel gewone woorden eindigen op een korte, lichte lettergreep zonder toon: **谢
 4. **Gebruik je hand.** Teken de toon in de lucht terwijl je praat: vlak, omhoog, laag, scherp omlaag. Het voelt gek, maar het werkt.
 5. **Blijf niet hangen.** In een echt gesprek helpt de context je. Praat, word begrepen, en word steeds beter.
 
-In Mandarin Hero zitten tonen er vanaf de eerste les in: elk woord en elke zin heeft audio, en elke lettergreep heeft de kleur van zijn toon. Ga je op reis? Lees dan ook [de Chinese zinnen die je echt nodig hebt](/blog/op-reis-naar-china-zinnen/).
+In Mandarin Hero zitten tonen er vanaf de eerste les in: elk woord en elke zin heeft audio, en elke lettergreep heeft de kleur van zijn toon. Je kunt een woord ook zelf zeggen en zien welke lettergreep de verkeerde toon had; je eerste drie checks zijn gratis. Ga je op reis? Lees dan ook [de Chinese zinnen die je echt nodig hebt](/blog/op-reis-naar-china-zinnen/).

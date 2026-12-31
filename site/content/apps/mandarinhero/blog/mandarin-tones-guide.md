@@ -66,4 +66,4 @@ Many common words end in a short, light syllable without a tone: **谢谢** *xi�
 4. **Use your hand.** Draw the tone in the air as you speak: flat, up, down low, sharp down. It sounds silly, and it works.
 5. **Don't freeze.** In a real conversation, context carries you. Speak, get understood, and keep improving.
 
-Mandarin Hero puts tones in from the first lesson: every word and phrase has audio, and every syllable is coloured by its tone. If you're wondering how long this takes, here's [an honest timeline to conversational Mandarin](/blog/how-long-to-learn-conversational-mandarin/).
+Mandarin Hero puts tones in from the first lesson: every word and phrase has audio, and every syllable is coloured by its tone. You can also say a word yourself and see which syllable had the wrong tone; your first three checks are free. If you're wondering how long this takes, here's [an honest timeline to conversational Mandarin](/blog/how-long-to-learn-conversational-mandarin/).

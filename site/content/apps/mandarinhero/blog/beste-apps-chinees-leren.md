@@ -25,7 +25,7 @@ De meeste apps voor Chinees leren je *over* de taal. Veel minder apps zorgen dat
 
 | App | Het best voor | Spreken oefenen | Alledaagse spreektaal |
 |---|---|---|---|
-| **Mandarin Hero** | Echte gesprekken, vanaf nul | Rollenspel hardop in elke les, en een tooncheck per lettergreep (Hero Pro) | De kern |
+| **Mandarin Hero** | Echte gesprekken, vanaf nul | Rollenspel hardop in elke les, en een tooncheck per lettergreep (3 gratis, daarna Hero Pro) | De kern |
 | **HelloChinese** | Een gestructureerde start | Spraakherkenning beoordeelt je uitspraak | Een beetje |
 | **Duolingo** | Een dagelijkse gewoonte als spel | Korte nazeg-oefeningen | Beperkt |
 | **Anki** | Alles herhalen, volledig zelf in te richten | Niet ingebouwd | Hangt af van je kaarten |
@@ -38,7 +38,7 @@ De meeste apps voor Chinees leren je *over* de taal. Veel minder apps zorgen dat
 
 Elke les is een echte situatie: eten bestellen, een taxi, het vliegveld, de dokter, chatten met een vriend op WeChat, karaoke. Eerst leer je de belangrijkste woorden, dan de handige zinnen. Daarna hoor je het gesprek zoals mensen het echt voeren, en speel je je eigen rol hardop.
 
-De app luistert ook hoe je het zegt. Op een spreekkaart zeg je het woord of de zin uit je hoofd, en elke lettergreep wordt groen of rood voor de toon. Bij een rode zie je welke toon je wél zei. De check gaat uit van de tonen zoals mensen ze echt uitspreken, dus 你好 hoort te klinken als *ní hǎo*. Alles gebeurt op je telefoon, dus je opname blijft daar. De tooncheck hoort bij Hero Pro.
+De app luistert ook hoe je het zegt. Op een spreekkaart zeg je het woord of de zin uit je hoofd, en elke lettergreep wordt groen of rood voor de toon. Bij een rode zie je welke toon je wél zei. De check gaat uit van de tonen zoals mensen ze echt uitspreken, dus 你好 hoort te klinken als *ní hǎo*. Alles gebeurt op je telefoon, dus je opname blijft daar. Je eerste drie checks zijn gratis; daarna hoort de tooncheck bij Hero Pro.
 
 Gespreide herhaling laat elk woord en elke zin terugkomen vlak voordat je ze vergeet. De zinnen gebruiken de partikels en vaste uitdrukkingen die Chinezen zelf gebruiken (好啊, 加个微信吧, 还差得远呢), geen schoolboekzinnen. Er zijn 35 lessen, plus alle woorden van HSK 1 tot en met 6 om extra te oefenen. De hele app, met elke kaart, is in het Nederlands of Engels.
 

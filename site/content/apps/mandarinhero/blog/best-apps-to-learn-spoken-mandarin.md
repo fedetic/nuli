@@ -24,7 +24,7 @@ Most Mandarin apps are built to teach you *about* Chinese. Fewer are built to ge
 
 | App | Best for | Speaking practice | Everyday, colloquial phrasing |
 |---|---|---|---|
-| **Mandarin Hero** | Real-life conversations, beginners up | Role-play out loud in every lesson, and a tone check on every syllable (Hero Pro) | Core focus |
+| **Mandarin Hero** | Real-life conversations, beginners up | Role-play out loud in every lesson, and a tone check on every syllable (3 free, then Hero Pro) | Core focus |
 | **HelloChinese** | A structured start for beginners | Speech recognition scores your pronunciation | Some |
 | **Duolingo** | A daily, game-like habit | Short repeat-after-me exercises | Limited |
 | **Anki** | Reviewing anything, fully customisable | None built in | Depends on your deck |
@@ -37,7 +37,7 @@ Most Mandarin apps are built to teach you *about* Chinese. Fewer are built to ge
 
 Every lesson is a real situation: ordering food, a taxi, the airport, the doctor, chatting with a friend on WeChat, KTV. First you learn its key words, then its handy phrases. Then you hear the conversation as people really have it, and play your part out loud in a role-play.
 
-It also listens to how you say it. On a Speak card you say the word or phrase from memory, and every syllable turns green or red for its tone. A red one tells you which tone you said instead. It expects the tones people really use, so 你好 should sound like *ní hǎo*. The check runs on your phone, so your recording never leaves it. It's part of Hero Pro.
+It also listens to how you say it. On a Speak card you say the word or phrase from memory, and every syllable turns green or red for its tone. A red one tells you which tone you said instead. It expects the tones people really use, so 你好 should sound like *ní hǎo*. The check runs on your phone, so your recording never leaves it. Your first three checks are free; after that it's part of Hero Pro.
 
 Spaced repetition brings every word and phrase back right before you'd forget it. The lines use the particles and set phrases natives use (好啊, 加个微信吧, 还差得远呢), not textbook phrasing. There are 35 lessons, plus all HSK 1 to 6 vocabulary for extra practice, and the whole app is in English or Dutch.
 
